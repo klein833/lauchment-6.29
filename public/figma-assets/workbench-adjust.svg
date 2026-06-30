@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="teenyicons:adjust-horizontal-solid" clip-path="url(#clip0_0_18)">
+<path id="Vector" d="M9 0H6V2H0V3H6V5H9V3H15V2H9V0ZM5 5H2V7H0V8H2V10H5V8H15V7H5V5ZM13 10H10V12H0V13H10V15H13V13H15V12H13V10Z" fill="var(--fill-0, #333333)"/>
+</g>
+<defs>
+<clipPath id="clip0_0_18">
+<rect width="15" height="15" fill="white"/>
+</clipPath>
+</defs>
+</svg>
